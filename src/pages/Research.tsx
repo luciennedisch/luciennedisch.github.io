@@ -8,11 +8,11 @@ export const Research = () => {
       <ul className="space-y-8">
         <li className="border-l border-gray-200 pl-6">
           <p className="text-gray-900 font-medium">
-            A Distributional Value-Added Framework with Latent Heterogeneity for Bipartite Educational Networks
+            A Distributional Value-Added Framework with Latent Heterogeneity for Bipartite Networks
           </p>
           <p className="text-sm text-gray-700 leading-relaxed">
-            This paper develops a value-added framework in which an
-            organization’s effect varies across the individuals matched to it,
+            This paper develops a value-added framework in which the effect of the organization (e.g., a school)
+            varies across the individuals matched to it (e.g., students or teachers),
             with types on both sides latent.
           </p>
         </li>
