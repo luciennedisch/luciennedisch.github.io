@@ -47,6 +47,16 @@ the University of Chicago.</em>
           </p>
         </li>
 
+          <li className="border-l border-gray-200 pl-6">
+          <p className="text-gray-900 font-medium">
+            Effects of Family Disruption on Child Development: The Moderating Role of Residential Relocation
+          </p>
+          <p className="text-sm text-gray-700 leading-relaxed">
+            This paper studies the consequences of family disruption and associated change
+of residence for human capital formation. 
+          </p>
+        </li>
+        
         <li className="border-l border-gray-200 pl-6">
           <p className="text-gray-900 font-medium">
             People- or Place-Based Policies to Tackle Disadvantage? Evidence
