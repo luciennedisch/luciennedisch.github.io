@@ -37,7 +37,7 @@ the University of Chicago.</em>
             The University of Applied Sciences Movement and Intergenerational Mobility in Switzerland
           </p>
           <p className="text-sm text-gray-600 mb-1">
-            <em>joint with Melanie Häner-Müller and Christoph A. Schaltegger</em>
+            <em>(with Melanie Häner-Müller and Christoph A. Schaltegger)</em>
           </p>
           <p className="text-sm text-gray-700 leading-relaxed">
             Exploiting the staggered rollout of Swiss universities of applied
