@@ -30,7 +30,7 @@ export const Research = () => {
 
         <li className="border-l border-gray-200 pl-6">
           <p className="text-gray-900 font-medium">
-            Universities of Applied Sciences and Intergenerational Mobility
+            The University of Applied Sciences Movement and Intergenerational Mobility in Switzerland
           </p>
           <p className="text-sm text-gray-600 mb-1">
             <em>joint with Melanie Häner-Müller and Christoph A. Schaltegger</em>
