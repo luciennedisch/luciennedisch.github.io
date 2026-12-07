@@ -21,6 +21,10 @@ export const Research = () => {
           <p className="text-gray-900 font-medium">
             What Makes a Good Manager? Evidence from Teachers and Principals
           </p>
+          <p className="text-sm text-gray-600 mb-1">
+            <em>This research is funded by the Becker Friedman Institute at
+the University of Chicago.</em>
+          </p>
           <p className="text-sm text-gray-700 leading-relaxed">
             Using matched student–teacher–principal data, this paper investigates whether worker and manager quality are
             complementary, and how each relates to turnover and mobility between
