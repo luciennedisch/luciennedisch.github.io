@@ -1,4 +1,4 @@
-# Simple workflow for deploying static content to GitHub Pages
+# Workflow for building and deploying the site to GitHub Pages
 name: Deploy static content to Pages
 
 on:
@@ -21,11 +21,8 @@ concurrency:
   cancel-in-progress: true
 
 jobs:
-  # Single deploy job since we're just deploying
-  deploy:
-    environment:
-      name: github-pages
-      url: ${{ steps.deployment.outputs.page_url }}
+  # Job 1: build the site and upload it
+  build:
     runs-on: ubuntu-latest
     steps:
       - name: Checkout
@@ -46,6 +43,15 @@ jobs:
         with:
           # Upload dist folder
           path: "./dist"
+
+  # Job 2: deploy, starting only after the build job has finished
+  deploy:
+    needs: build
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    runs-on: ubuntu-latest
+    steps:
       - name: Deploy to GitHub Pages
         id: deployment
         uses: actions/deploy-pages@v4
