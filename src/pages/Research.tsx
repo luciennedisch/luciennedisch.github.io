@@ -13,7 +13,7 @@ export const Research = () => {
           <p className="text-sm text-gray-700 leading-relaxed">
             This paper develops a value-added framework in which the effect of the organization (e.g., a school)
             varies across the individuals matched to it (e.g., students or teachers),
-            with types on both sides latent.
+            with types on both sides unobserved.
           </p>
         </li>
 
